@@ -56,7 +56,7 @@ Pin the module to a release tag:
 
 ```hcl
 module "identity" {
-  source = "git::https://github.com/AIRCLOUD-PL/entra-id-cross-cloud-identity-module.git?ref=v1.0.0"
+  source = "git::https://github.com/AIRCLOUD-PL/entra-id-cross-cloud-identity-module.git?ref=v2.0.0"
 
   roles = {
     "platform-admins" = {
@@ -75,7 +75,7 @@ All inputs and outputs are listed in the generated reference below ([Inputs](#in
 
 ```hcl
 module "identity" {
-  source = "git::https://github.com/AIRCLOUD-PL/entra-id-cross-cloud-identity-module.git?ref=v1.0.0"
+  source = "git::https://github.com/AIRCLOUD-PL/entra-id-cross-cloud-identity-module.git?ref=v2.0.0"
 
   roles = {
     "platform-admins" = {
@@ -130,17 +130,17 @@ This module is licensed under the MIT License. See [LICENSE](LICENSE) for detail
 | Name | Version |
 | ---- | ------- |
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.5.0 |
-| <a name="requirement_aws"></a> [aws](#requirement\_aws) | ~> 5.0 |
+| <a name="requirement_aws"></a> [aws](#requirement\_aws) | ~> 6.0 |
 | <a name="requirement_azuread"></a> [azuread](#requirement\_azuread) | ~> 3.0 |
-| <a name="requirement_google"></a> [google](#requirement\_google) | ~> 6.0 |
+| <a name="requirement_google"></a> [google](#requirement\_google) | ~> 8.0 |
 
 ## Providers
 
 | Name | Version |
 | ---- | ------- |
-| <a name="provider_aws"></a> [aws](#provider\_aws) | 5.100.0 |
+| <a name="provider_aws"></a> [aws](#provider\_aws) | 6.75.0 |
 | <a name="provider_azuread"></a> [azuread](#provider\_azuread) | 3.10.0 |
-| <a name="provider_google"></a> [google](#provider\_google) | 6.50.0 |
+| <a name="provider_google"></a> [google](#provider\_google) | 8.12.0 |
 
 ## Modules
 
